@@ -1,5 +1,16 @@
 # 슈퍼로봇대전 알파 플레이스테이션 한국어화
 
+## 0.3 변경 내역
+
+### 수정 사항
+
+- 강화파츠 목록의 수량 라벨을 `남`에서 `잔`으로 바꿨습니다.
+- 강화파츠 13종의 설명을 기존 효과와 수치를 유지하면서 줄여 설명 칸 안에 들어가도록 수정했습니다.
+
+### 추가된 기능
+
+없음.
+
 ## 0.2 변경 내역
 
 ### 수정 사항
@@ -94,12 +105,12 @@
 | 파일 크기 | 646,374,288바이트 |
 | SHA-256 | `97566b8bbb9841b38af4761c905b91bd703c328dc83f1284f9e6b85114355410` |
 
-1. [0.2 릴리스](https://github.com/geesekim/ps-srw-alpha-korean-patch/releases/tag/v0.2)에서 `SRW_ALPHA_KO_0.2.xdelta`를 내려받습니다.
-2. xdelta 패치 도구에서 원본 트랙 1 BIN과 `SRW_ALPHA_KO_0.2.xdelta`를 지정하고, 별도 파일인 `SRW_ALPHA_KO_0.2.bin`으로 저장합니다.
-3. 결과 BIN과 같은 폴더에 다음 내용을 `SRW_ALPHA_KO_0.2.cue`로 저장하고 에뮬레이터에서 CUE를 엽니다.
+1. [0.3 릴리스](https://github.com/geesekim/ps-srw-alpha-korean-patch/releases/tag/v0.3)에서 `SRW_ALPHA_KO_0.3.xdelta`를 내려받습니다.
+2. xdelta 패치 도구에서 원본 트랙 1 BIN과 `SRW_ALPHA_KO_0.3.xdelta`를 지정하고, 별도 파일인 `SRW_ALPHA_KO_0.3.bin`으로 저장합니다.
+3. 결과 BIN과 같은 폴더에 다음 내용을 `SRW_ALPHA_KO_0.3.cue`로 저장하고 에뮬레이터에서 CUE를 엽니다.
 
 ```cue
-FILE "SRW_ALPHA_KO_0.2.bin" BINARY
+FILE "SRW_ALPHA_KO_0.3.bin" BINARY
   TRACK 01 MODE2/2352
     INDEX 01 00:00:00
 ```
