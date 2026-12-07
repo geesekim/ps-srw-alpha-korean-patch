@@ -1,5 +1,16 @@
 # 슈퍼로봇대전 알파 플레이스테이션 한국어화
 
+## 0.2 변경 내역
+
+### 수정 사항
+
+- 강화파츠 이름을 `템=레이의회로`에서 `템레이의회로`로 수정했습니다.
+- 강화파츠 설명의 마지막 줄을 `격추시 수리비 10이 됨`으로 줄여 설명 칸 안에 표시되도록 수정했습니다.
+
+### 추가된 기능
+
+없음.
+
 ## 0.1 변경 내역
 
 ### 수정 사항
@@ -83,12 +94,12 @@
 | 파일 크기 | 646,374,288바이트 |
 | SHA-256 | `97566b8bbb9841b38af4761c905b91bd703c328dc83f1284f9e6b85114355410` |
 
-1. [0.1 릴리스](https://github.com/geesekim/ps-srw-alpha-korean-patch/releases/tag/v0.1)에서 `SRW_ALPHA_KO_0.1.xdelta`를 내려받습니다.
-2. xdelta 패치 도구에서 원본 트랙 1 BIN과 `SRW_ALPHA_KO_0.1.xdelta`를 지정하고, 별도 파일인 `SRW_ALPHA_KO_0.1.bin`으로 저장합니다.
-3. 결과 BIN과 같은 폴더에 다음 내용을 `SRW_ALPHA_KO_0.1.cue`로 저장하고 에뮬레이터에서 CUE를 엽니다.
+1. [0.2 릴리스](https://github.com/geesekim/ps-srw-alpha-korean-patch/releases/tag/v0.2)에서 `SRW_ALPHA_KO_0.2.xdelta`를 내려받습니다.
+2. xdelta 패치 도구에서 원본 트랙 1 BIN과 `SRW_ALPHA_KO_0.2.xdelta`를 지정하고, 별도 파일인 `SRW_ALPHA_KO_0.2.bin`으로 저장합니다.
+3. 결과 BIN과 같은 폴더에 다음 내용을 `SRW_ALPHA_KO_0.2.cue`로 저장하고 에뮬레이터에서 CUE를 엽니다.
 
 ```cue
-FILE "SRW_ALPHA_KO_0.1.bin" BINARY
+FILE "SRW_ALPHA_KO_0.2.bin" BINARY
   TRACK 01 MODE2/2352
     INDEX 01 00:00:00
 ```
