@@ -1,5 +1,22 @@
 # 슈퍼로봇대전 알파 플레이스테이션 한국어화
 
+[0.5 릴리스](https://github.com/geesekim/ps-srw-alpha-korean-patch/releases/tag/v0.5)에서 최신 패치를 내려받을 수 있습니다.
+
+## 0.5 변경 내역
+
+### 수정 사항
+
+- `카츠라기 1위`와 `카츠라기 일위`를 `카츠라기 대위`로 수정했습니다.
+- 대사에서 마침표가 다음 줄 맨 앞에 놓이던 곳의 줄바꿈을 수정했습니다.
+- 제12화 미나미아타리아섬 경로의 연애 포인트 안내를 줄이고, 제14화 클리어 인터미션에 제15화 진입 전 연애 포인트를 얻는 선택지를 안내하도록 수정했습니다.
+- 숨겨진요소 안내에서 빠져 있던 포인트 가산·감점, 기체 입수와 파일럿 합류, 보상, 엔딩 분기 조건을 보완했습니다. 제57화의 연애·라이벌 포인트 선택은 제56화 클리어 인터미션에서 미리 확인할 수 있습니다.
+- 빌바인 야간미채 안내의 클리어 숙련도 조건을 45 이상에서 33 이상으로 바로잡았습니다.
+- 숨겨진요소의 중복 안내를 제거하고, 두 줄짜리 안내가 한 페이지에 표시되도록 수정했습니다. 분기를 확정하기 전에는 다음 시나리오 제목을 함께 표시합니다.
+
+### 추가된 기능
+
+없음.
+
 ## 0.4 변경 내역
 
 ### 수정 사항
@@ -124,12 +141,12 @@
 | 파일 크기 | 646,374,288바이트 |
 | SHA-256 | `97566b8bbb9841b38af4761c905b91bd703c328dc83f1284f9e6b85114355410` |
 
-1. [0.4 릴리스](https://github.com/geesekim/ps-srw-alpha-korean-patch/releases/tag/v0.4)에서 `SRW_ALPHA_KO_0.4.xdelta`를 내려받습니다.
-2. xdelta 패치 도구에서 원본 트랙 1 BIN과 `SRW_ALPHA_KO_0.4.xdelta`를 지정하고, 별도 파일인 `SRW_ALPHA_KO_0.4.bin`으로 저장합니다.
-3. 결과 BIN과 같은 폴더에 다음 내용을 `SRW_ALPHA_KO_0.4.cue`로 저장하고 에뮬레이터에서 CUE를 엽니다.
+1. [0.5 릴리스](https://github.com/geesekim/ps-srw-alpha-korean-patch/releases/tag/v0.5)에서 `SRW_ALPHA_KO_0.5.xdelta`를 내려받습니다.
+2. xdelta 패치 도구에서 원본 트랙 1 BIN과 `SRW_ALPHA_KO_0.5.xdelta`를 지정하고, 별도 파일인 `SRW_ALPHA_KO_0.5.bin`으로 저장합니다.
+3. 결과 BIN과 같은 폴더에 다음 내용을 `SRW_ALPHA_KO_0.5.cue`로 저장하고 에뮬레이터에서 CUE를 엽니다.
 
 ```cue
-FILE "SRW_ALPHA_KO_0.4.bin" BINARY
+FILE "SRW_ALPHA_KO_0.5.bin" BINARY
   TRACK 01 MODE2/2352
     INDEX 01 00:00:00
 ```
