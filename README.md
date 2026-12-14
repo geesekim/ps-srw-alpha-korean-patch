@@ -1,6 +1,18 @@
 # 슈퍼로봇대전 알파 플레이스테이션 한국어화
 
-[0.6.2 릴리스](https://github.com/geesekim/ps-srw-alpha-korean-patch/releases/tag/v0.6.2)에서 최신 패치를 내려받을 수 있습니다.
+[0.6.3 릴리스](https://github.com/geesekim/ps-srw-alpha-korean-patch/releases/tag/v0.6.3)에서 최신 패치를 내려받을 수 있습니다.
+
+## 0.6.3 변경 내역
+
+### 수정 사항
+
+- 제29화에서 이름이 리프 슬래셔로 반격한 뒤 전투와 관계없는 음성이 계속 재생되며 진행이 멈추는 문제를 고쳤습니다.
+- 다른 기체의 전투나 맵병기 연출에서도 음성 재생과 전투 자료 읽기가 겹치면 음성이 끝난 뒤 자료를 다시 읽도록 했습니다.
+- 톱림과 보텀림의 핀포인트배리어펀치에 빠져 있던 전투 연출을 연결했습니다.
+
+### 추가된 기능
+
+없음.
 
 ## 0.6.2 변경 내역
 
@@ -184,14 +196,14 @@
 | 파일 크기 | 646,374,288바이트 |
 | SHA-256 | `97566b8bbb9841b38af4761c905b91bd703c328dc83f1284f9e6b85114355410` |
 
-1. [0.6.2 릴리스](https://github.com/geesekim/ps-srw-alpha-korean-patch/releases/tag/v0.6.2)에서 `SRW_ALPHA_KO_0.6.2.xdelta`를 내려받습니다.
-2. xdelta 패치 도구에서 원본 트랙 1 BIN과 `SRW_ALPHA_KO_0.6.2.xdelta`를 지정하고, 별도 파일인 `SRW_ALPHA_KO_0.6.2.bin`으로 저장합니다.
-3. 결과 BIN과 같은 폴더에 다음 내용을 `SRW_ALPHA_KO_0.6.2.cue`로 저장하고 에뮬레이터에서 CUE를 엽니다.
+1. [0.6.3 릴리스](https://github.com/geesekim/ps-srw-alpha-korean-patch/releases/tag/v0.6.3)에서 `SRW_ALPHA_KO_0.6.3.xdelta`를 내려받습니다.
+2. xdelta 패치 도구에서 원본 트랙 1 BIN과 `SRW_ALPHA_KO_0.6.3.xdelta`를 지정하고, 별도 파일인 `SRW_ALPHA_KO_0.6.3.bin`으로 저장합니다.
+3. 결과 BIN과 같은 폴더에 다음 내용을 `SRW_ALPHA_KO_0.6.3.cue`로 저장하고 에뮬레이터에서 CUE를 엽니다.
 
 ```cue
-FILE "SRW_ALPHA_KO_0.6.2.bin" BINARY
+FILE "SRW_ALPHA_KO_0.6.3.bin" BINARY
   TRACK 01 MODE2/2352
     INDEX 01 00:00:00
 ```
 
-기존 플레이를 이어 하려면 메모리 카드 파일을 백업한 뒤 타이틀 화면의 `LOAD` 또는 `CONTINUE`를 사용하세요. 패치 적용 전에 만든 에뮬레이터 세이브스테이트에는 원본 게임의 실행 코드가 들어 있을 수 있습니다.
+이전 버전에서 만든 에뮬레이터 세이브스테이트를 불러오면 수정 전 코드도 함께 복원될 수 있습니다. 메모리 카드를 백업하고 0.6.3 CUE로 게임을 새로 부팅한 뒤, 타이틀 화면에서 일반 저장은 `LOAD`, 중단 저장은 `CONTINUE`로 불러오세요.
